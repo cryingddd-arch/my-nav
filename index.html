@@ -6,14 +6,14 @@
     <title>专利业务工具集合 · 工作流导航</title>
     <style>
         :root {
-            --bg-base: #FBF9F6;
+            --bg-base: #FCFBF8;
             --text-primary: #1D1816;
-            --text-secondary: #706F6C;
-            --text-tertiary: #8A8580;
-            --line: #E5E2DD;
+            --text-secondary: #6B6A67;
+            --text-tertiary: #8C8883;
+            --line: #EAE7E2;
             --card-bg: #FFFFFF;
-            --card-shadow: 0 1px 2px rgba(29,24,22,.04), 0 4px 16px rgba(29,24,22,.04);
-            --card-shadow-hover: 0 2px 4px rgba(29,24,22,.05), 0 12px 32px rgba(29,24,22,.08);
+            --card-shadow: 0 1px 2px rgba(29,24,22,.035), 0 4px 14px rgba(29,24,22,.03);
+            --card-shadow-hover: 0 2px 4px rgba(29,24,22,.045), 0 12px 28px rgba(29,24,22,.06);
             --radius-lg: 20px;
             --radius-md: 14px;
         }
@@ -27,9 +27,9 @@
             min-height: 100vh;
             background-color: var(--bg-base);
             background-image:
-                radial-gradient(at 15% 0%, rgba(217,119,86,.06) 0, transparent 55%),
-                radial-gradient(at 85% 5%, rgba(176,148,120,.06) 0, transparent 55%),
-                radial-gradient(at 50% 100%, rgba(196,166,138,.05) 0, transparent 60%);
+                radial-gradient(at 15% 0%, rgba(217,119,86,.035) 0, transparent 55%),
+                radial-gradient(at 85% 5%, rgba(176,148,120,.035) 0, transparent 55%),
+                radial-gradient(at 50% 100%, rgba(196,166,138,.03) 0, transparent 60%);
             background-attachment: fixed;
             color: var(--text-primary);
             display: flex;
@@ -49,8 +49,8 @@
             pointer-events: none;
             z-index: 0;
             background-image:
-                linear-gradient(rgba(29,24,22,.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(29,24,22,.02) 1px, transparent 1px);
+                linear-gradient(rgba(29,24,22,.018) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(29,24,22,.018) 1px, transparent 1px);
             background-size: 40px 40px;
             -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 40%, transparent 100%);
             mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 40%, transparent 100%);
@@ -65,90 +65,9 @@
             font-weight: 700;
             letter-spacing: -0.035em;
             line-height: 1.2;
-            background: linear-gradient(160deg, #1D1816 30%, #6B5D52 100%);
+            background: linear-gradient(160deg, #1D1816 30%, #7A6A5E 100%);
             -webkit-background-clip: text;
-            background-clip: text;
-            -webkit-text-fill-color: transparent;
-            color: #1D1816;
-            margin-bottom: 14px;
-        }
-
-        .subtitle { font-size: 1.02rem; color: var(--text-secondary); line-height: 1.6; }
-
-        .nav-buttons {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
-            gap: 22px;
-            align-items: start;
-        }
-
-        .column {
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            padding: 20px;
-            background: rgba(255,255,255,.55);
-            border: 1px solid rgba(255,255,255,.85);
-            border-radius: var(--radius-lg);
-            backdrop-filter: blur(24px) saturate(1.4);
-            -webkit-backdrop-filter: blur(24px) saturate(1.4);
-            box-shadow: var(--card-shadow);
-            transition: box-shadow .35s cubic-bezier(.4,0,.2,1);
-            height: auto;
-            min-height: 0;
-            align-self: start;
-        }
-
-        .column:hover {
-            box-shadow: 0 2px 4px rgba(29,24,22,.04), 0 16px 40px rgba(29,24,22,.07);
-        }
-
-        .column-header {
-            padding: 4px 6px 14px;
-            border-bottom: 1px solid var(--line);
-            margin-bottom: 4px;
-        }
-
-        .column-title {
-            font-size: .95rem;
-            font-weight: 650;
-            letter-spacing: -0.01em;
-            display: flex;
-            align-items: center;
-            gap: 9px;
-        }
-
-        .accent-bar {
-            width: 3px; height: 16px; border-radius: 999px; flex-shrink: 0;
-        }
-
-        .btn-wrapper {
-            position: relative;
-            background: var(--card-bg);
-            border: 1px solid var(--line);
-            border-radius: var(--radius-md);
-            padding: 15px 16px;
-            box-shadow: var(--card-shadow);
-            transition: transform .28s cubic-bezier(.4,0,.2,1),
-                        box-shadow .28s cubic-bezier(.4,0,.2,1),
-                        border-color .28s ease;
-            text-align: left;
-            overflow: hidden;
-            height: auto;
-        }
-
-        .btn-wrapper:hover {
-            transform: translateY(-3px);
-            box-shadow: var(--card-shadow-hover);
-            border-color: #EADFD5;
-        }
-
-        .nav-btn::after {
-            content: ""; position: absolute; inset: 0;
-            border-radius: var(--radius-md); z-index: 2;
-        }
-
-        .nav-btn {
+            .nav-btn {
             position: relative; z-index: 1;
             display: block;
             font-size: .93rem;
@@ -168,9 +87,10 @@
             line-height: 1.65;
             color: var(--text-tertiary);
             font-weight: 450;
-            border-top: 1px dashed rgba(29,24,22,.08);
+            border-top: 1px dashed rgba(29,24,22,.06);
             padding-top: 9px;
             margin-top: 7px;
+            white-space: pre-line;
         }
 
         .description span {
@@ -199,9 +119,9 @@
             letter-spacing: .02em;
             padding: 2.5px 7px;
             border-radius: 5px;
-            color: var(--badge-color, #CC6B49);
-            background: var(--badge-bg, rgba(204,107,73,.08));
-            border: 1px solid var(--badge-border, rgba(204,107,73,.20));
+            color: var(--badge-color, #2563eb);
+            background: var(--badge-bg, rgba(37,99,235,.08));
+            border: 1px solid var(--badge-border, rgba(37,99,235,.18));
             line-height: 1;
         }
 
@@ -209,6 +129,7 @@
             body { padding: 44px 16px 60px; }
             header { margin-bottom: 36px; }
             .nav-buttons { grid-template-columns: 1fr; gap: 16px; }
+            .layout-column { gap: 12px; }
             .column { padding: 16px; border-radius: 18px; }
             .subtitle { font-size: .92rem; }
         }
@@ -231,6 +152,7 @@
     </div>
 
     <script>
+        /* ============ 配色方案（保留原有 6 组强调色，未改动） ============ */
         const COLOR_SCHEMES = [
             { accent: '#D97756', badge: '#CC6B49', badgeBg: 'rgba(204,107,73,.08)',  badgeBorder: 'rgba(204,107,73,.20)' },
             { accent: '#B08968', badge: '#97724F', badgeBg: 'rgba(151,114,79,.08)',  badgeBorder: 'rgba(151,114,79,.20)' },
@@ -240,105 +162,103 @@
             { accent: '#7D8C74', badge: '#65735C', badgeBg: 'rgba(101,115,92,.08)',  badgeBorder: 'rgba(101,115,92,.20)' },
         ];
 
-        /* ============ 数据：补全后的卡组 ============ */
+        /* ============ 数据：完整卡组（字段命名与原文一致） ============ */
         const columns = [
             {
-                // 公众意见 + 答复审查意见 —— 纵向相邻（同一列内）
-                id: 'col-opinion',
-                group: [
-                    {
-                        title: '🗣️ 公众意见（新增）',
-                        colorIdx: 5,
-                        buttons: [
-                            { name: '🗣️ 公众意见撰写', url: 'https://brainmaker.netease.com/v4?model=chatFlow_6e07f727-393e-4a0d-a283-d2ba50d850d4', desc: '撰写针对中国专利的第三方公众意见', integrated: false, items: ['梳理对比文件与证据', '生成意见陈述初稿'] },
-                        ]
-                    },
-                    {
-                        title: '📬 答复审查意见',
-                        colorIdx: 1,
-                        buttons: [
-                            { name: '✉️ 审查意见答复撰写', url: '#', desc: '针对审查意见通知书撰写答复稿', integrated: true, items: ['逐条分析审查意见', '生成意见陈述与修改建议'] },
-                            { name: '🔍 对比文件分析', url: '#', desc: '拆解对比文件技术方案与区别特征', integrated: false, items: ['技术特征比对', '区别特征归纳'] },
-                        ]
-                    }
+                id: 'col6',
+                title: '🗣️ 公众意见（新增）',
+                colorIdx: 5,
+                buttons: [
+                    { name: '🗣️ 公众意见撰写', url: 'https://brainmaker.netease.com/v4?model=chatFlow_6e07f727-393e-4a0d-a283-d2ba50d850d4', desc: '撰写针对中国专利的第三方公众意见', integrated: false },
                 ]
             },
             {
-                id: 'col-apply',
-                group: [
-                    {
-                        title: '📝 专利申请',
-                        colorIdx: 0,
-                        buttons: [
-                            { name: '🔧 专利申请辅助工具（集成板）', url: 'https://brainmaker.netease.com/v3?model=chatFlow_93573c47-c682-4684-b81c-77e6e197c308', desc: '一站式专利申请辅助', integrated: true, items: ['权利要求 + 说明书协同生成'] },
-                            { name: '✍️ 权利要求撰写', url: 'https://brainmaker.netease.com/v3?model=chatFlow_757e3fb2-8391-4bfc-afd8-4cab00c89f91', desc: '1.理解技术交底书；2.撰写权利要求书', integrated: false, items: ['理解技术交底书', '撰写权利要求书'] },
-                            { name: '📄 说明书撰写', url: '#', desc: '依据权利要求与技术交底书生成说明书', integrated: false, items: ['背景技术与发明内容', '具体实施方式扩写'] },
-                            { name: '📑 摘要撰写', url: '#', desc: '生成符合规范的说明书摘要', integrated: false, items: ['摘要正文与摘要附图说明'] },
-                        ]
-                    }
+                id: 'col1',
+                title: '📝 专利申请',
+                colorIdx: 0,
+                buttons: [
+                    { name: '🔧 专利申请辅助工具（集成板）', url: 'https://brainmaker.netease.com/v3?model=chatFlow_93573c47-c682-4684-b81c-77e6e197c308', desc: '一站式专利申请辅助', integrated: true },
+                    { name: '✍️ 权利要求撰写', url: 'https://brainmaker.netease.com/v3?model=chatFlow_757e3fb2-8391-4bfc-afd8-4cab00c89f91', desc: '1.理解技术交底书\n2.撰写权利要求书', integrated: false },
+                    { name: '📄 说明书撰写', url: 'https://brainmaker.netease.com/v3?model=chatFlow_c781e80b-dac0-49b4-b2db-dce14972c758', desc: '1.撰写专利说明书\n2.补充实施例', integrated: false },
                 ]
             },
             {
-                id: 'col-monitor',
-                group: [
-                    {
-                        // 腾讯专利监控 —— 位于原答复审查意见的位置（第二列位）
-                        title: '🛰️ 腾讯专利监控',
-                        colorIdx: 3,
-                        buttons: [
-                            { name: '📡 腾讯专利监控平台', url: '#', desc: '订阅竞争对手与领域专利动态', integrated: true, items: ['竞品专利跟踪', '诉讼与转让预警'] },
-                            { name: '🔔 监控任务配置', url: '#', desc: '设置监控关键词、申请人、分类号', integrated: false, items: ['关键词 / 申请人订阅', '定期报告推送'] },
-                        ]
-                    }
+                id: 'col2',
+                title: '📬 答复审查意见',
+                colorIdx: 1,
+                buttons: [
+                    { name: '✉️ 审查意见答复撰写', url: '#', desc: '针对审查意见通知书撰写答复稿', integrated: true },
+                    { name: '🔍 对比文件分析', url: '#', desc: '拆解对比文件技术方案与区别特征', integrated: false },
                 ]
             },
             {
-                // 交底书相关 + 绘图相关 —— 纵向相邻（交底书在腾讯监控原位置、绘图紧邻其下）
-                id: 'col-disclosure',
-                group: [
-                    {
-                        title: '📚 交底书相关',
-                        colorIdx: 2,
-                        buttons: [
-                            { name: '📝 技术交底书撰写', url: '#', desc: '引导发明人完善技术交底书', integrated: false, items: ['技术问题与方案梳理', '实施例补充提示'] },
-                            { name: '🧩 交底书质量检查', url: '#', desc: '检查交底书完整性与可专利性', integrated: true, items: ['要素完整性校验', '可专利性初判'] },
-                        ]
-                    },
-                    {
-                        title: '🎨 绘图相关',
-                        colorIdx: 4,
-                        buttons: [
-                            { name: '🖼️ 附图生成', url: '#', desc: '根据技术方案生成专利附图草图', integrated: false, items: ['流程图 / 结构图草图'] },
-                            { name: '🏷️ 附图标记整理', url: '#', desc: '整理附图标记与说明书对应关系', integrated: false, items: ['标记编号一致性检查'] },
-                        ]
-                    }
+                id: 'col3',
+                title: '📡 腾讯专利监控',
+                colorIdx: 2,
+                buttons: [
+                    { name: '📊 专利监控看板', url: '#', desc: '实时监控竞品专利申请动态', integrated: false },
+                    { name: '🔔 预警订阅', url: '#', desc: '订阅关键技术领域专利预警', integrated: false },
+                ]
+            },
+            {
+                id: 'col4',
+                title: '📋 交底书相关',
+                colorIdx: 3,
+                buttons: [
+                    { name: '📝 技术交底书撰写', url: '#', desc: '辅助发明人规范撰写技术交底书', integrated: false },
+                    { name: '🧩 交底书质量评估', url: '#', desc: '评估交底书完整性与可专利性', integrated: false },
+                ]
+            },
+            {
+                id: 'col5',
+                title: '🎨 绘图相关',
+                colorIdx: 4,
+                buttons: [
+                    { name: '🖼️ 专利附图绘制', url: '#', desc: '根据交底书生成符合规范的附图', integrated: false },
+                    { name: '📐 附图标注校验', url: '#', desc: '校核附图标记与说明书一致性', integrated: false },
                 ]
             }
         ];
 
-        /* ============ 渲染 ============ */
-        const container = document.getElementById('navButtons');
+        /* ============ 渲染：公众意见+答复意见 纵向相邻，交底书+绘图 纵向相邻 ============ */
+        const ADJACENT_GROUPS = [
+            ['col6', 'col2'],
+            ['col4', 'col5'],
+        ];
 
-        function renderGroup(group) {
-            const scheme = COLOR_SCHEMES[group.colorIdx % COLOR_SCHEMES.length];
-            const col = document.createElement('div');
-            col.className = 'column';
+        function createCard(col) {
+            const scheme = COLOR_SCHEMES[col.colorIdx] || COLOR_SCHEMES[0];
 
-            const header = document.createElement('div');
-            header.className = 'column-header';
-            header.innerHTML =
-                '<div class="column-title">' +
-                    '<span class="accent-bar" style="background:' + scheme.accent + '"></span>' +
-                    '<span>' + group.title + '</span>' +
-                '</div>';
-            col.appendChild(header);
+            const columnEl = document.createElement('div');
+            columnEl.className = 'column';
+            columnEl.dataset.id = col.id;
 
-            group.buttons.forEach(function (btn) {
-                const wrap = document.createElement('div');
-                wrap.className = 'btn-wrapper' + (btn.integrated ? ' is-integrated' : '');
-                wrap.style.setProperty('--badge-color', scheme.badge);
-                wrap.style.setProperty('--badge-bg', scheme.badgeBg);
-                wrap.style.setProperty('--badge-border', scheme.badgeBorder);
+            const headerEl = document.createElement('div');
+            headerEl.className = 'column-header';
+
+            const titleEl = document.createElement('div');
+            titleEl.className = 'column-title';
+
+            const bar = document.createElement('span');
+            bar.className = 'accent-bar';
+            bar.style.background = scheme.accent;
+
+            const titleText = document.createElement('span');
+            titleText.textContent = col.title;
+
+            titleEl.appendChild(bar);
+            titleEl.appendChild(titleText);
+            headerEl.appendChild(titleEl);
+            columnEl.appendChild(headerEl);
+
+            col.buttons.forEach(function (btn) {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'btn-wrapper' + (btn.integrated ? ' is-integrated' : '');
+                if (btn.integrated) {
+                    wrapper.style.setProperty('--badge-color', scheme.badge);
+                    wrapper.style.setProperty('--badge-bg', scheme.badgeBg);
+                    wrapper.style.setProperty('--badge-border', scheme.badgeBorder);
+                }
 
                 const a = document.createElement('a');
                 a.className = 'nav-btn';
@@ -346,39 +266,60 @@
                 a.target = '_blank';
                 a.rel = 'noopener noreferrer';
                 a.textContent = btn.name;
-                wrap.appendChild(a);
+                wrapper.appendChild(a);
 
                 const desc = document.createElement('div');
                 desc.className = 'description';
-                (btn.items || [btn.desc]).forEach(function (line) {
-                    const s = document.createElement('span');
-                    s.textContent = line;
-                    desc.appendChild(s);
+                /* desc 原文保留，按行拆分 → 每行一个带圆点的 span */
+                var lines = String(btn.desc || '').split('\n').filter(function (s) { return s.trim() !== ''; });
+                if (lines.length === 0) lines = [''];
+                lines.forEach(function (line) {
+                    var sp = document.createElement('span');
+                    sp.textContent = line;
+                    desc.appendChild(sp);
                 });
-                wrap.appendChild(desc);
+                wrapper.appendChild(desc);
 
-                col.appendChild(wrap);
+                columnEl.appendChild(wrapper);
             });
 
-            return col;
+            return columnEl;
         }
 
-        columns.forEach(function (block) {
-            // 每列容器：内部多个分组纵向相邻
-            const stack = document.createElement('div');
-            stack.className = 'layout-column';
-            stack.style.display = 'flex';
-            stack.style.flexDirection = 'column';
-            stack.style.gap = '14px';
-            stack.style.alignSelf = 'start';
-            stack.style.minWidth = '0';
+        (function renderAll() {
+            var container = document.getElementById('navButtons');
+            var byId = {};
+            columns.forEach(function (col) { byId[col.id] = col; });
 
-            block.group.forEach(function (g) {
-                stack.appendChild(renderGroup(g));
+            var rendered = {};
+            var layoutCols = [];
+
+            /* 先处理相邻组：每组生成一个 layout-column，内部纵向堆叠 */
+            ADJACENT_GROUPS.forEach(function (groupIds) {
+                var groupCols = groupIds.map(function (id) { return byId[id]; }).filter(Boolean);
+                if (groupCols.length === 0) return;
+
+                var layoutEl = document.createElement('div');
+                layoutEl.className = 'layout-column';
+                groupCols.forEach(function (col) {
+                    layoutEl.appendChild(createCard(col));
+                    rendered[col.id] = true;
+                });
+                layoutCols.push(layoutEl);
             });
 
-            container.appendChild(stack);
-        });
+            /* 再处理未分组卡组：各自独立成一格 */
+            columns.forEach(function (col) {
+                if (rendered[col.id]) return;
+                var layoutEl = document.createElement('div');
+                layoutEl.className = 'layout-column';
+                layoutEl.appendChild(createCard(col));
+                layoutCols.push(layoutEl);
+                rendered[col.id] = true;
+            });
+
+            layoutCols.forEach(function (el) { container.appendChild(el); });
+        })();
     </script>
 </body>
 </html>
