@@ -76,11 +76,12 @@
 
         .subtitle { font-size: 1.02rem; color: var(--text-secondary); line-height: 1.6; }
 
-        /* ============ 网格 ============ */
+        /* ============ 自适应网格 ============ */
         .nav-buttons {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
             gap: 22px;
+            /* 关键：让每一行的高度根据内容自动拉伸，且列之间不对齐 */
             align-items: start;
         }
 
@@ -97,6 +98,10 @@
             -webkit-backdrop-filter: blur(24px) saturate(1.4);
             box-shadow: var(--card-shadow);
             transition: box-shadow .35s cubic-bezier(.4,0,.2,1);
+            /* 关键：允许在 flex 中根据内容自适应高度 */
+            height: auto;
+            min-height: 0;
+            align-self: start;
         }
 
         .column:hover {
@@ -135,6 +140,8 @@
                         border-color .28s ease;
             text-align: left;
             overflow: hidden;
+            /* 自适应高度：根据内容 */
+            height: auto;
         }
 
         .btn-wrapper:hover {
@@ -154,7 +161,7 @@
             font-size: .93rem;
             font-weight: 600;
             line-height: 1.45;
-            letter-spacing: -0.01em;
+            letter01em;
             text-decoration: none;
             color: var(--text-primary);
             margin-bottom: 7px;
