@@ -6,14 +6,14 @@
     <title>专利业务工具集合 · 工作流导航</title>
     <style>
         :root {
-            --bg-base: #f5f7fa;
-            --text-primary: #263238;
-            --text-secondary: #546e7a;
-            --text-tertiary: #78909c;
-            --line: #e3e9ef;
+            --bg-base: #fffefd;
+            --text-primary: #2a2622;
+            --text-secondary: #6b625a;
+            --text-tertiary: #948a80;
+            --line: #f0ebe4;
             --card-bg: #ffffff;
-            --card-shadow: 0 2px 6px rgba(38,50,56,.05), 0 6px 18px rgba(38,50,56,.04);
-            --card-shadow-hover: 0 4px 10px rgba(38,50,56,.07), 0 14px 34px rgba(38,50,56,.09);
+            --card-shadow: 0 2px 6px rgba(90,70,50,.05), 0 6px 18px rgba(90,70,50,.04);
+            --card-shadow-hover: 0 4px 10px rgba(90,70,50,.07), 0 14px 34px rgba(90,70,50,.09);
             --radius-lg: 18px;
             --radius-md: 12px;
         }
@@ -27,9 +27,9 @@
             min-height: 100vh;
             background-color: var(--bg-base);
             background-image:
-                radial-gradient(at 12% 0%, rgba(129, 140, 168, .07) 0, transparent 55%),
-                radial-gradient(at 88% 8%, rgba(140, 168, 158, .06) 0, transparent 55%),
-                radial-gradient(at 50% 100%, rgba(168, 158, 140, .05) 0, transparent 60%);
+                radial-gradient(at 12% 0%, rgba(196, 138, 92, .02) 0, transparent 55%),
+                radial-gradient(at 88% 8%, rgba(212, 170, 116, .018) 0, transparent 55%),
+                radial-gradient(at 50% 100%, rgba(188, 138, 108, .015) 0, transparent 60%);
             background-attachment: fixed;
             color: var(--text-primary);
             display: flex;
@@ -49,8 +49,8 @@
             pointer-events: none;
             z-index: 0;
             background-image:
-                linear-gradient(rgba(38,50,56,.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(38,50,56,.02) 1px, transparent 1px);
+                linear-gradient(rgba(90,70,50,.008) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(90,70,50,.008) 1px, transparent 1px);
             background-size: 36px 36px;
             -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 42%, transparent 100%);
             mask-image: radial-gradient(ellipse 80% 70% at 50% 0%, #000 42%, transparent 100%);
@@ -66,11 +66,11 @@
             font-weight: 700;
             letter-spacing: -0.03em;
             line-height: 1.22;
-            background: linear-gradient(150deg, #2b3a42 30%, #5b7079 100%);
+            background: linear-gradient(150deg, #2b211a 30%, #7a5a44 100%);
             -webkit-background-clip: text;
             background-clip: text;
             -webkit-text-fill-color: transparent;
-            color: #2b3a42;
+            color: #2b211a;
             margin-bottom: 12px;
         }
 
@@ -99,8 +99,8 @@
             flex-direction: column;
             gap: 11px;
             padding: 18px;
-            background: rgba(255,255,255,.62);
-            border: 1px solid rgba(255,255,255,.9);
+            background: rgba(255, 255, 255, .6);
+            border: 1px solid rgba(255, 255, 255, .92);
             border-radius: var(--radius-lg);
             backdrop-filter: blur(22px) saturate(1.35);
             -webkit-backdrop-filter: blur(22px) saturate(1.35);
@@ -112,7 +112,7 @@
         }
 
         .column:hover {
-            box-shadow: 0 3px 8px rgba(38,50,56,.05), 0 16px 38px rgba(38,50,56,.07);
+            box-shadow: 0 3px 8px rgba(90,70,50,.05), 0 16px 38px rgba(90,70,50,.07);
         }
 
         .column-header {
@@ -141,7 +141,7 @@
             border: 1px solid var(--line);
             border-radius: var(--radius-md);
             padding: 14px 15px;
-            box-shadow: 0 1px 2px rgba(38,50,56,.03);
+            box-shadow: 0 1px 2px rgba(90,70,50,.03);
             transition: transform .26s cubic-bezier(.4,0,.2,1),
                         box-shadow .26s cubic-bezier(.4,0,.2,1),
                         border-color .26s ease;
@@ -153,7 +153,7 @@
         .btn-wrapper:hover {
             transform: translateY(-2px);
             box-shadow: var(--card-shadow-hover);
-            border-color: #dbe4ec;
+            border-color: #f2e9dd;
         }
 
         .nav-btn::after {
@@ -181,7 +181,7 @@
             line-height: 1.62;
             color: var(--text-tertiary);
             font-weight: 450;
-            border-top: 1px dashed rgba(38,50,56,.07);
+            border-top: 1px dashed rgba(90,70,50,.06);
             padding-top: 8px;
             margin-top: 6px;
         }
@@ -213,9 +213,9 @@
             letter-spacing: .02em;
             padding: 2.5px 7px;
             border-radius: 5px;
-            color: var(--badge-color, #5c6b8a);
-            background: var(--badge-bg, rgba(92,107,138,.08));
-            border: 1px solid var(--badge-border, rgba(92,107,138,.18));
+            color: var(--badge-color, #a4653a);
+            background: var(--badge-bg, rgba(164,101,58,.08));
+            border: 1px solid var(--badge-border, rgba(164,101,58,.18));
             line-height: 1;
         }
 
@@ -247,14 +247,14 @@
     </div>
 
     <script>
-        /* ============ 柔和莫兰迪配色 ============ */
+        /* ============ 柔和暖色调配色 ============ */
         const COLOR_SCHEMES = [
-            { accent: '#5c6b8a', badge: '#475569', badgeBg: 'rgba(71,85,105,.07)',   badgeBorder: 'rgba(71,85,105,.18)' },  // 石板蓝
-            { accent: '#6d8b7a', badge: '#4f7a66', badgeBg: 'rgba(79,122,102,.07)',  badgeBorder: 'rgba(79,122,102,.18)' }, // 灰绿
-            { accent: '#a8836a', badge: '#966f52', badgeBg: 'rgba(150,111,82,.07)',  badgeBorder: 'rgba(150,111,82,.18)' }, // 陶土
-            { accent: '#8a7fa8', badge: '#756a99', badgeBg: 'rgba(117,106,153,.07)', badgeBorder: 'rgba(117,106,153,.18)' },// 灰紫
-            { accent: '#a87a86', badge: '#96606f', badgeBg: 'rgba(150,96,111,.07)',  badgeBorder: 'rgba(150,96,111,.18)' }, // 玫瑰灰
-            { accent: '#8a9099', badge: '#6f7681', badgeBg: 'rgba(111,118,129,.07)', badgeBorder: 'rgba(111,118,129,.18)' },// 中性灰
+            { accent: '#c1784a', badge: '#a45f34', badgeBg: 'rgba(164,95,52,.07)',   badgeBorder: 'rgba(164,95,52,.18)' },  // 陶土橙
+            { accent: '#a98467', badge: '#8c6244', badgeBg: 'rgba(140,98,68,.07)',   badgeBorder: 'rgba(140,98,68,.18)' }, // 暖棕
+            { accent: '#c79a52', badge: '#a5793a', badgeBg: 'rgba(165,121,58,.07)',  badgeBorder: 'rgba(165,121,58,.18)' }, // 琥珀金
+            { accent: '#a3927e', badge: '#82715f', badgeBg: 'rgba(130,113,95,.07)',  badgeBorder: 'rgba(130,113,95,.18)' }, // 暖灰褐
+            { accent: '#b9836f', badge: '#9c6550', badgeBg: 'rgba(156,101,80,.07)',  badgeBorder: 'rgba(156,101,80,.18)' }, // 玫瑰棕
+            { accent: '#a89e92', badge: '#877d70', badgeBg: 'rgba(135,125,112,.07)', badgeBorder: 'rgba(135,125,112,.18)' },// 米灰
         ];
 
         /* ============ 数据结构：按“列 → 纵向相邻分组”组织 ============ */
